@@ -47,7 +47,7 @@ src/
 
 ### Hooks Utilizados
 
-- `useRecoilState`: Para ler e escrever átomos
+- `useRecoilState`: Para ler e escrever átomos.
 - `useRecoilValue`: Para ler valores de átomos/seletores
 - `useSetRecoilState`: Para apenas escrever em átomos
 
